@@ -1,0 +1,135 @@
+Seven-player full rankings | 6 games
+Math Magic, February 2020 | Arihant Bansal | Developed with OpenAI Codex
+
+Find [START] to begin. Then search for the winners in order,
+including brackets. The final order lists the strongest player first.
+
+Winners so far     Next game or predicted order
+------------------------------------------------
+[START]            A vs B
+[A]                C vs D
+[B]                C vs D
+[AC]               E vs F
+[AD]               E vs F
+[BC]               E vs F
+[BD]               E vs F
+[ACE]              A vs C
+[ACF]              A vs C
+[ADE]              A vs D
+[ADF]              A vs D
+[BCE]              B vs C
+[BCF]              B vs C
+[BDE]              B vs D
+[BDF]              B vs D
+[ACEA]             C vs G
+[ACEC]             A vs G
+[ACFA]             C vs G
+[ACFC]             A vs G
+[ADEA]             D vs G
+[ADED]             A vs G
+[ADFA]             D vs G
+[ADFD]             A vs G
+[BCEB]             C vs G
+[BCEC]             B vs G
+[BCFB]             C vs G
+[BCFC]             B vs G
+[BDEB]             D vs G
+[BDED]             B vs G
+[BDFB]             D vs G
+[BDFD]             B vs G
+[ACEAC]            D vs G
+[ACEAG]            E vs G
+[ACECA]            B vs G
+[ACECG]            E vs G
+[ACFAC]            D vs G
+[ACFAG]            F vs G
+[ACFCA]            B vs G
+[ACFCG]            F vs G
+[ADEAD]            C vs G
+[ADEAG]            E vs G
+[ADEDA]            B vs G
+[ADEDG]            E vs G
+[ADFAD]            C vs G
+[ADFAG]            F vs G
+[ADFDA]            B vs G
+[ADFDG]            F vs G
+[BCEBC]            D vs G
+[BCEBG]            E vs G
+[BCECB]            A vs G
+[BCECG]            E vs G
+[BCFBC]            D vs G
+[BCFBG]            F vs G
+[BCFCB]            A vs G
+[BCFCG]            F vs G
+[BDEBD]            C vs G
+[BDEBG]            E vs G
+[BDEDB]            A vs G
+[BDEDG]            E vs G
+[BDFBD]            C vs G
+[BDFBG]            F vs G
+[BDFDB]            A vs G
+[BDFDG]            F vs G
+[ACEACD]           A > B > C > D > E > F > G
+[ACEACG]           A > B > C > G > D > E > F
+[ACEAGE]           A > B > E > G > C > D > F
+[ACEAGG]           A > B > G > C > D > E > F
+[ACECAB]           C > D > A > B > E > F > G
+[ACECAG]           C > D > A > G > B > E > F
+[ACECGE]           C > D > E > G > A > B > F
+[ACECGG]           C > D > G > A > B > E > F
+[ACFACD]           A > B > C > D > F > E > G
+[ACFACG]           A > B > C > G > D > F > E
+[ACFAGF]           A > B > F > G > C > D > E
+[ACFAGG]           A > B > G > C > D > F > E
+[ACFCAB]           C > D > A > B > F > E > G
+[ACFCAG]           C > D > A > G > B > F > E
+[ACFCGF]           C > D > F > G > A > B > E
+[ACFCGG]           C > D > G > A > B > F > E
+[ADEADC]           A > B > D > C > E > F > G
+[ADEADG]           A > B > D > G > C > E > F
+[ADEAGE]           A > B > E > G > D > C > F
+[ADEAGG]           A > B > G > D > C > E > F
+[ADEDAB]           D > C > A > B > E > F > G
+[ADEDAG]           D > C > A > G > B > E > F
+[ADEDGE]           D > C > E > G > A > B > F
+[ADEDGG]           D > C > G > A > B > E > F
+[ADFADC]           A > B > D > C > F > E > G
+[ADFADG]           A > B > D > G > C > F > E
+[ADFAGF]           A > B > F > G > D > C > E
+[ADFAGG]           A > B > G > D > C > F > E
+[ADFDAB]           D > C > A > B > F > E > G
+[ADFDAG]           D > C > A > G > B > F > E
+[ADFDGF]           D > C > F > G > A > B > E
+[ADFDGG]           D > C > G > A > B > F > E
+[BCEBCD]           B > A > C > D > E > F > G
+[BCEBCG]           B > A > C > G > D > E > F
+[BCEBGE]           B > A > E > G > C > D > F
+[BCEBGG]           B > A > G > C > D > E > F
+[BCECBA]           C > D > B > A > E > F > G
+[BCECBG]           C > D > B > G > A > E > F
+[BCECGE]           C > D > E > G > B > A > F
+[BCECGG]           C > D > G > B > A > E > F
+[BCFBCD]           B > A > C > D > F > E > G
+[BCFBCG]           B > A > C > G > D > F > E
+[BCFBGF]           B > A > F > G > C > D > E
+[BCFBGG]           B > A > G > C > D > F > E
+[BCFCBA]           C > D > B > A > F > E > G
+[BCFCBG]           C > D > B > G > A > F > E
+[BCFCGF]           C > D > F > G > B > A > E
+[BCFCGG]           C > D > G > B > A > F > E
+[BDEBDC]           B > A > D > C > E > F > G
+[BDEBDG]           B > A > D > G > C > E > F
+[BDEBGE]           B > A > E > G > D > C > F
+[BDEBGG]           B > A > G > D > C > E > F
+[BDEDBA]           D > C > B > A > E > F > G
+[BDEDBG]           D > C > B > G > A > E > F
+[BDEDGE]           D > C > E > G > B > A > F
+[BDEDGG]           D > C > G > B > A > E > F
+[BDFBDC]           B > A > D > C > F > E > G
+[BDFBDG]           B > A > D > G > C > F > E
+[BDFBGF]           B > A > F > G > D > C > E
+[BDFBGG]           B > A > G > D > C > F > E
+[BDFDBA]           D > C > B > A > F > E > G
+[BDFDBG]           D > C > B > G > A > F > E
+[BDFDGF]           D > C > F > G > B > A > E
+[BDFDGG]           D > C > G > B > A > F > E

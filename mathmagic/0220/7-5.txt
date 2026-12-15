@@ -1,0 +1,71 @@
+Seven-player full rankings | 5 games
+Math Magic, February 2020 | Arihant Bansal | Developed with OpenAI Codex
+
+Find [START] to begin. Then search for the winners in order,
+including brackets. The final order lists the strongest player first.
+
+Winners so far     Next game or predicted order
+------------------------------------------------
+[START]            A vs B
+[A]                C vs D
+[B]                C vs D
+[AC]               E vs F
+[AD]               E vs F
+[BC]               E vs F
+[BD]               E vs F
+[ACE]              A vs C
+[ACF]              A vs C
+[ADE]              A vs D
+[ADF]              A vs D
+[BCE]              B vs C
+[BCF]              B vs C
+[BDE]              B vs D
+[BDF]              B vs D
+[ACEA]             C vs G
+[ACEC]             A vs G
+[ACFA]             C vs G
+[ACFC]             A vs G
+[ADEA]             D vs G
+[ADED]             A vs G
+[ADFA]             D vs G
+[ADFD]             A vs G
+[BCEB]             C vs G
+[BCEC]             B vs G
+[BCFB]             C vs G
+[BCFC]             B vs G
+[BDEB]             D vs G
+[BDED]             B vs G
+[BDFB]             D vs G
+[BDFD]             B vs G
+[ACEAC]            A > B > C > D > E > F > G
+[ACEAG]            A > B > G > C > D > E > F
+[ACECA]            C > D > A > B > E > F > G
+[ACECG]            C > D > G > A > B > E > F
+[ACFAC]            A > B > C > D > F > E > G
+[ACFAG]            A > B > G > C > D > F > E
+[ACFCA]            C > D > A > B > F > E > G
+[ACFCG]            C > D > G > A > B > F > E
+[ADEAD]            A > B > D > C > E > F > G
+[ADEAG]            A > B > G > D > C > E > F
+[ADEDA]            D > C > A > B > E > F > G
+[ADEDG]            D > C > G > A > B > E > F
+[ADFAD]            A > B > D > C > F > E > G
+[ADFAG]            A > B > G > D > C > F > E
+[ADFDA]            D > C > A > B > F > E > G
+[ADFDG]            D > C > G > A > B > F > E
+[BCEBC]            B > A > C > D > E > F > G
+[BCEBG]            B > A > G > C > D > E > F
+[BCECB]            C > D > B > A > E > F > G
+[BCECG]            C > D > G > B > A > E > F
+[BCFBC]            B > A > C > D > F > E > G
+[BCFBG]            B > A > G > C > D > F > E
+[BCFCB]            C > D > B > A > F > E > G
+[BCFCG]            C > D > G > B > A > F > E
+[BDEBD]            B > A > D > C > E > F > G
+[BDEBG]            B > A > G > D > C > E > F
+[BDEDB]            D > C > B > A > E > F > G
+[BDEDG]            D > C > G > B > A > E > F
+[BDFBD]            B > A > D > C > F > E > G
+[BDFBG]            B > A > G > D > C > F > E
+[BDFDB]            D > C > B > A > F > E > G
+[BDFDG]            D > C > G > B > A > F > E

@@ -1,0 +1,15 @@
+Seven-player full rankings | 2 games
+Math Magic, February 2020 | Arihant Bansal | Developed with OpenAI Codex
+
+Find [START] to begin. Then search for the winners in order,
+including brackets. The final order lists the strongest player first.
+
+Winners so far     Next game or predicted order
+------------------------------------------------
+[START]            A vs B
+[A]                C vs D
+[B]                C vs D
+[AC]               A > B > C > D > E > F > G
+[AD]               A > B > D > C > E > F > G
+[BC]               B > A > C > D > E > F > G
+[BD]               B > A > D > C > E > F > G

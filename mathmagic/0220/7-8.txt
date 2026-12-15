@@ -1,0 +1,519 @@
+Seven-player full rankings | 8 games
+Math Magic, February 2020 | Arihant Bansal | Developed with OpenAI Codex
+
+Find [START] to begin. Then search for the winners in order,
+including brackets. The final order lists the strongest player first.
+
+Winners so far     Next game or predicted order
+------------------------------------------------
+[START]            A vs B
+[A]                C vs D
+[B]                C vs D
+[AC]               E vs F
+[AD]               E vs F
+[BC]               E vs F
+[BD]               E vs F
+[ACE]              A vs C
+[ACF]              A vs C
+[ADE]              A vs D
+[ADF]              A vs D
+[BCE]              B vs C
+[BCF]              B vs C
+[BDE]              B vs D
+[BDF]              B vs D
+[ACEA]             C vs G
+[ACEC]             A vs G
+[ACFA]             C vs G
+[ACFC]             A vs G
+[ADEA]             D vs G
+[ADED]             A vs G
+[ADFA]             D vs G
+[ADFD]             A vs G
+[BCEB]             C vs G
+[BCEC]             B vs G
+[BCFB]             C vs G
+[BCFC]             B vs G
+[BDEB]             D vs G
+[BDED]             B vs G
+[BDFB]             D vs G
+[BDFD]             B vs G
+[ACEAC]            D vs G
+[ACEAG]            E vs G
+[ACECA]            B vs G
+[ACECG]            E vs G
+[ACFAC]            D vs G
+[ACFAG]            F vs G
+[ACFCA]            B vs G
+[ACFCG]            F vs G
+[ADEAD]            C vs G
+[ADEAG]            E vs G
+[ADEDA]            B vs G
+[ADEDG]            E vs G
+[ADFAD]            C vs G
+[ADFAG]            F vs G
+[ADFDA]            B vs G
+[ADFDG]            F vs G
+[BCEBC]            D vs G
+[BCEBG]            E vs G
+[BCECB]            A vs G
+[BCECG]            E vs G
+[BCFBC]            D vs G
+[BCFBG]            F vs G
+[BCFCB]            A vs G
+[BCFCG]            F vs G
+[BDEBD]            C vs G
+[BDEBG]            E vs G
+[BDEDB]            A vs G
+[BDEDG]            E vs G
+[BDFBD]            C vs G
+[BDFBG]            F vs G
+[BDFDB]            A vs G
+[BDFDG]            F vs G
+[ACEACD]           B vs D
+[ACEACG]           B vs G
+[ACEAGE]           B vs C
+[ACEAGG]           D vs F
+[ACECAB]           D vs B
+[ACECAG]           D vs G
+[ACECGE]           D vs A
+[ACECGG]           B vs F
+[ACFACD]           B vs D
+[ACFACG]           B vs G
+[ACFAGF]           B vs C
+[ACFAGG]           D vs E
+[ACFCAB]           D vs B
+[ACFCAG]           D vs G
+[ACFCGF]           D vs A
+[ACFCGG]           B vs E
+[ADEADC]           B vs C
+[ADEADG]           B vs G
+[ADEAGE]           B vs D
+[ADEAGG]           C vs F
+[ADEDAB]           C vs B
+[ADEDAG]           C vs G
+[ADEDGE]           C vs A
+[ADEDGG]           B vs F
+[ADFADC]           B vs C
+[ADFADG]           B vs G
+[ADFAGF]           B vs D
+[ADFAGG]           C vs E
+[ADFDAB]           C vs B
+[ADFDAG]           C vs G
+[ADFDGF]           C vs A
+[ADFDGG]           B vs E
+[BCEBCD]           A vs D
+[BCEBCG]           A vs G
+[BCEBGE]           A vs C
+[BCEBGG]           D vs F
+[BCECBA]           D vs A
+[BCECBG]           D vs G
+[BCECGE]           D vs B
+[BCECGG]           A vs F
+[BCFBCD]           A vs D
+[BCFBCG]           A vs G
+[BCFBGF]           A vs C
+[BCFBGG]           D vs E
+[BCFCBA]           D vs A
+[BCFCBG]           D vs G
+[BCFCGF]           D vs B
+[BCFCGG]           A vs E
+[BDEBDC]           A vs C
+[BDEBDG]           A vs G
+[BDEBGE]           A vs D
+[BDEBGG]           C vs F
+[BDEDBA]           C vs A
+[BDEDBG]           C vs G
+[BDEDGE]           C vs B
+[BDEDGG]           A vs F
+[BDFBDC]           A vs C
+[BDFBDG]           A vs G
+[BDFBGF]           A vs D
+[BDFBGG]           C vs E
+[BDFDBA]           C vs A
+[BDFDBG]           C vs G
+[BDFDGF]           C vs B
+[BDFDGG]           A vs E
+[ACEACDB]          B vs C
+[ACEACDD]          B vs G
+[ACEACGB]          B vs C
+[ACEACGG]          B vs D
+[ACEAGEB]          B vs G
+[ACEAGEC]          B vs D
+[ACEAGGD]          A vs G
+[ACEAGGF]          B vs F
+[ACECABB]          D vs G
+[ACECABD]          D vs A
+[ACECAGD]          D vs A
+[ACECAGG]          D vs B
+[ACECGEA]          D vs B
+[ACECGED]          D vs G
+[ACECGGB]          C vs G
+[ACECGGF]          D vs F
+[ACFACDB]          B vs C
+[ACFACDD]          B vs G
+[ACFACGB]          B vs C
+[ACFACGG]          B vs D
+[ACFAGFB]          B vs G
+[ACFAGFC]          B vs D
+[ACFAGGD]          A vs G
+[ACFAGGE]          B vs E
+[ACFCABB]          D vs G
+[ACFCABD]          D vs A
+[ACFCAGD]          D vs A
+[ACFCAGG]          D vs B
+[ACFCGFA]          D vs B
+[ACFCGFD]          D vs G
+[ACFCGGB]          C vs G
+[ACFCGGE]          D vs E
+[ADEADCB]          B vs D
+[ADEADCC]          B vs G
+[ADEADGB]          B vs D
+[ADEADGG]          B vs C
+[ADEAGEB]          B vs G
+[ADEAGED]          B vs C
+[ADEAGGC]          A vs G
+[ADEAGGF]          B vs F
+[ADEDABB]          C vs G
+[ADEDABC]          C vs A
+[ADEDAGC]          C vs A
+[ADEDAGG]          C vs B
+[ADEDGEA]          C vs B
+[ADEDGEC]          C vs G
+[ADEDGGB]          D vs G
+[ADEDGGF]          C vs F
+[ADFADCB]          B vs D
+[ADFADCC]          B vs G
+[ADFADGB]          B vs D
+[ADFADGG]          B vs C
+[ADFAGFB]          B vs G
+[ADFAGFD]          B vs C
+[ADFAGGC]          A vs G
+[ADFAGGE]          B vs E
+[ADFDABB]          C vs G
+[ADFDABC]          C vs A
+[ADFDAGC]          C vs A
+[ADFDAGG]          C vs B
+[ADFDGFA]          C vs B
+[ADFDGFC]          C vs G
+[ADFDGGB]          D vs G
+[ADFDGGE]          C vs E
+[BCEBCDA]          A vs C
+[BCEBCDD]          A vs G
+[BCEBCGA]          A vs C
+[BCEBCGG]          A vs D
+[BCEBGEA]          A vs G
+[BCEBGEC]          A vs D
+[BCEBGGD]          B vs G
+[BCEBGGF]          A vs F
+[BCECBAA]          D vs G
+[BCECBAD]          D vs B
+[BCECBGD]          D vs B
+[BCECBGG]          D vs A
+[BCECGEB]          D vs A
+[BCECGED]          D vs G
+[BCECGGA]          C vs G
+[BCECGGF]          D vs F
+[BCFBCDA]          A vs C
+[BCFBCDD]          A vs G
+[BCFBCGA]          A vs C
+[BCFBCGG]          A vs D
+[BCFBGFA]          A vs G
+[BCFBGFC]          A vs D
+[BCFBGGD]          B vs G
+[BCFBGGE]          A vs E
+[BCFCBAA]          D vs G
+[BCFCBAD]          D vs B
+[BCFCBGD]          D vs B
+[BCFCBGG]          D vs A
+[BCFCGFB]          D vs A
+[BCFCGFD]          D vs G
+[BCFCGGA]          C vs G
+[BCFCGGE]          D vs E
+[BDEBDCA]          A vs D
+[BDEBDCC]          A vs G
+[BDEBDGA]          A vs D
+[BDEBDGG]          A vs C
+[BDEBGEA]          A vs G
+[BDEBGED]          A vs C
+[BDEBGGC]          B vs G
+[BDEBGGF]          A vs F
+[BDEDBAA]          C vs G
+[BDEDBAC]          C vs B
+[BDEDBGC]          C vs B
+[BDEDBGG]          C vs A
+[BDEDGEB]          C vs A
+[BDEDGEC]          C vs G
+[BDEDGGA]          D vs G
+[BDEDGGF]          C vs F
+[BDFBDCA]          A vs D
+[BDFBDCC]          A vs G
+[BDFBDGA]          A vs D
+[BDFBDGG]          A vs C
+[BDFBGFA]          A vs G
+[BDFBGFD]          A vs C
+[BDFBGGC]          B vs G
+[BDFBGGE]          A vs E
+[BDFDBAA]          C vs G
+[BDFDBAC]          C vs B
+[BDFDBGC]          C vs B
+[BDFDBGG]          C vs A
+[BDFDGFB]          C vs A
+[BDFDGFC]          C vs G
+[BDFDGGA]          D vs G
+[BDFDGGE]          C vs E
+[ACEACDBB]         A > B > C > D > E > F > G
+[ACEACDBC]         A > C > B > D > E > F > G
+[ACEACDDB]         A > C > D > B > E > F > G
+[ACEACDDG]         A > C > D > G > B > E > F
+[ACEACGBB]         A > B > C > G > D > E > F
+[ACEACGBC]         A > C > B > G > D > E > F
+[ACEACGGB]         A > C > G > B > D > E > F
+[ACEACGGD]         A > C > G > D > B > E > F
+[ACEAGEBB]         A > B > E > G > C > D > F
+[ACEAGEBG]         A > E > G > B > C > D > F
+[ACEAGECB]         A > E > G > C > B > D > F
+[ACEAGECD]         A > E > G > C > D > B > F
+[ACEAGGDA]         A > B > G > C > D > E > F
+[ACEAGGDG]         G > A > B > C > D > E > F
+[ACEAGGFB]         A > B > G > C > E > F > D
+[ACEAGGFF]         A > G > E > F > B > C > D
+[ACECABBD]         C > A > B > D > E > F > G
+[ACECABBG]         C > A > B > G > D > E > F
+[ACECABDA]         C > A > D > B > E > F > G
+[ACECABDD]         C > D > A > B > E > F > G
+[ACECAGDA]         C > A > D > G > B > E > F
+[ACECAGDD]         C > D > A > G > B > E > F
+[ACECAGGB]         C > A > G > B > D > E > F
+[ACECAGGD]         C > A > G > D > B > E > F
+[ACECGEAB]         C > E > G > A > B > D > F
+[ACECGEAD]         C > E > G > A > D > B > F
+[ACECGEDD]         C > D > E > G > A > B > F
+[ACECGEDG]         C > E > G > D > A > B > F
+[ACECGGBC]         C > D > G > A > B > E > F
+[ACECGGBG]         G > C > D > A > B > E > F
+[ACECGGFD]         C > D > G > A > E > F > B
+[ACECGGFF]         C > G > E > F > D > A > B
+[ACFACDBB]         A > B > C > D > F > E > G
+[ACFACDBC]         A > C > B > D > F > E > G
+[ACFACDDB]         A > C > D > B > F > E > G
+[ACFACDDG]         A > C > D > G > B > F > E
+[ACFACGBB]         A > B > C > G > D > F > E
+[ACFACGBC]         A > C > B > G > D > F > E
+[ACFACGGB]         A > C > G > B > D > F > E
+[ACFACGGD]         A > C > G > D > B > F > E
+[ACFAGFBB]         A > B > F > G > C > D > E
+[ACFAGFBG]         A > F > G > B > C > D > E
+[ACFAGFCB]         A > F > G > C > B > D > E
+[ACFAGFCD]         A > F > G > C > D > B > E
+[ACFAGGDA]         A > B > G > C > D > F > E
+[ACFAGGDG]         G > A > B > C > D > F > E
+[ACFAGGEB]         A > B > G > C > F > E > D
+[ACFAGGEE]         A > G > F > E > B > C > D
+[ACFCABBD]         C > A > B > D > F > E > G
+[ACFCABBG]         C > A > B > G > D > F > E
+[ACFCABDA]         C > A > D > B > F > E > G
+[ACFCABDD]         C > D > A > B > F > E > G
+[ACFCAGDA]         C > A > D > G > B > F > E
+[ACFCAGDD]         C > D > A > G > B > F > E
+[ACFCAGGB]         C > A > G > B > D > F > E
+[ACFCAGGD]         C > A > G > D > B > F > E
+[ACFCGFAB]         C > F > G > A > B > D > E
+[ACFCGFAD]         C > F > G > A > D > B > E
+[ACFCGFDD]         C > D > F > G > A > B > E
+[ACFCGFDG]         C > F > G > D > A > B > E
+[ACFCGGBC]         C > D > G > A > B > F > E
+[ACFCGGBG]         G > C > D > A > B > F > E
+[ACFCGGED]         C > D > G > A > F > E > B
+[ACFCGGEE]         C > G > F > E > D > A > B
+[ADEADCBB]         A > B > D > C > E > F > G
+[ADEADCBD]         A > D > B > C > E > F > G
+[ADEADCCB]         A > D > C > B > E > F > G
+[ADEADCCG]         A > D > C > G > B > E > F
+[ADEADGBB]         A > B > D > G > C > E > F
+[ADEADGBD]         A > D > B > G > C > E > F
+[ADEADGGB]         A > D > G > B > C > E > F
+[ADEADGGC]         A > D > G > C > B > E > F
+[ADEAGEBB]         A > B > E > G > D > C > F
+[ADEAGEBG]         A > E > G > B > D > C > F
+[ADEAGEDB]         A > E > G > D > B > C > F
+[ADEAGEDC]         A > E > G > D > C > B > F
+[ADEAGGCA]         A > B > G > D > C > E > F
+[ADEAGGCG]         G > A > B > D > C > E > F
+[ADEAGGFB]         A > B > G > D > E > F > C
+[ADEAGGFF]         A > G > E > F > B > D > C
+[ADEDABBC]         D > A > B > C > E > F > G
+[ADEDABBG]         D > A > B > G > C > E > F
+[ADEDABCA]         D > A > C > B > E > F > G
+[ADEDABCC]         D > C > A > B > E > F > G
+[ADEDAGCA]         D > A > C > G > B > E > F
+[ADEDAGCC]         D > C > A > G > B > E > F
+[ADEDAGGB]         D > A > G > B > C > E > F
+[ADEDAGGC]         D > A > G > C > B > E > F
+[ADEDGEAB]         D > E > G > A > B > C > F
+[ADEDGEAC]         D > E > G > A > C > B > F
+[ADEDGECC]         D > C > E > G > A > B > F
+[ADEDGECG]         D > E > G > C > A > B > F
+[ADEDGGBD]         D > C > G > A > B > E > F
+[ADEDGGBG]         G > D > C > A > B > E > F
+[ADEDGGFC]         D > C > G > A > E > F > B
+[ADEDGGFF]         D > G > E > F > C > A > B
+[ADFADCBB]         A > B > D > C > F > E > G
+[ADFADCBD]         A > D > B > C > F > E > G
+[ADFADCCB]         A > D > C > B > F > E > G
+[ADFADCCG]         A > D > C > G > B > F > E
+[ADFADGBB]         A > B > D > G > C > F > E
+[ADFADGBD]         A > D > B > G > C > F > E
+[ADFADGGB]         A > D > G > B > C > F > E
+[ADFADGGC]         A > D > G > C > B > F > E
+[ADFAGFBB]         A > B > F > G > D > C > E
+[ADFAGFBG]         A > F > G > B > D > C > E
+[ADFAGFDB]         A > F > G > D > B > C > E
+[ADFAGFDC]         A > F > G > D > C > B > E
+[ADFAGGCA]         A > B > G > D > C > F > E
+[ADFAGGCG]         G > A > B > D > C > F > E
+[ADFAGGEB]         A > B > G > D > F > E > C
+[ADFAGGEE]         A > G > F > E > B > D > C
+[ADFDABBC]         D > A > B > C > F > E > G
+[ADFDABBG]         D > A > B > G > C > F > E
+[ADFDABCA]         D > A > C > B > F > E > G
+[ADFDABCC]         D > C > A > B > F > E > G
+[ADFDAGCA]         D > A > C > G > B > F > E
+[ADFDAGCC]         D > C > A > G > B > F > E
+[ADFDAGGB]         D > A > G > B > C > F > E
+[ADFDAGGC]         D > A > G > C > B > F > E
+[ADFDGFAB]         D > F > G > A > B > C > E
+[ADFDGFAC]         D > F > G > A > C > B > E
+[ADFDGFCC]         D > C > F > G > A > B > E
+[ADFDGFCG]         D > F > G > C > A > B > E
+[ADFDGGBD]         D > C > G > A > B > F > E
+[ADFDGGBG]         G > D > C > A > B > F > E
+[ADFDGGEC]         D > C > G > A > F > E > B
+[ADFDGGEE]         D > G > F > E > C > A > B
+[BCEBCDAA]         B > A > C > D > E > F > G
+[BCEBCDAC]         B > C > A > D > E > F > G
+[BCEBCDDA]         B > C > D > A > E > F > G
+[BCEBCDDG]         B > C > D > G > A > E > F
+[BCEBCGAA]         B > A > C > G > D > E > F
+[BCEBCGAC]         B > C > A > G > D > E > F
+[BCEBCGGA]         B > C > G > A > D > E > F
+[BCEBCGGD]         B > C > G > D > A > E > F
+[BCEBGEAA]         B > A > E > G > C > D > F
+[BCEBGEAG]         B > E > G > A > C > D > F
+[BCEBGECA]         B > E > G > C > A > D > F
+[BCEBGECD]         B > E > G > C > D > A > F
+[BCEBGGDB]         B > A > G > C > D > E > F
+[BCEBGGDG]         G > B > A > C > D > E > F
+[BCEBGGFA]         B > A > G > C > E > F > D
+[BCEBGGFF]         B > G > E > F > A > C > D
+[BCECBAAD]         C > B > A > D > E > F > G
+[BCECBAAG]         C > B > A > G > D > E > F
+[BCECBADB]         C > B > D > A > E > F > G
+[BCECBADD]         C > D > B > A > E > F > G
+[BCECBGDB]         C > B > D > G > A > E > F
+[BCECBGDD]         C > D > B > G > A > E > F
+[BCECBGGA]         C > B > G > A > D > E > F
+[BCECBGGD]         C > B > G > D > A > E > F
+[BCECGEBA]         C > E > G > B > A > D > F
+[BCECGEBD]         C > E > G > B > D > A > F
+[BCECGEDD]         C > D > E > G > B > A > F
+[BCECGEDG]         C > E > G > D > B > A > F
+[BCECGGAC]         C > D > G > B > A > E > F
+[BCECGGAG]         G > C > D > B > A > E > F
+[BCECGGFD]         C > D > G > B > E > F > A
+[BCECGGFF]         C > G > E > F > D > B > A
+[BCFBCDAA]         B > A > C > D > F > E > G
+[BCFBCDAC]         B > C > A > D > F > E > G
+[BCFBCDDA]         B > C > D > A > F > E > G
+[BCFBCDDG]         B > C > D > G > A > F > E
+[BCFBCGAA]         B > A > C > G > D > F > E
+[BCFBCGAC]         B > C > A > G > D > F > E
+[BCFBCGGA]         B > C > G > A > D > F > E
+[BCFBCGGD]         B > C > G > D > A > F > E
+[BCFBGFAA]         B > A > F > G > C > D > E
+[BCFBGFAG]         B > F > G > A > C > D > E
+[BCFBGFCA]         B > F > G > C > A > D > E
+[BCFBGFCD]         B > F > G > C > D > A > E
+[BCFBGGDB]         B > A > G > C > D > F > E
+[BCFBGGDG]         G > B > A > C > D > F > E
+[BCFBGGEA]         B > A > G > C > F > E > D
+[BCFBGGEE]         B > G > F > E > A > C > D
+[BCFCBAAD]         C > B > A > D > F > E > G
+[BCFCBAAG]         C > B > A > G > D > F > E
+[BCFCBADB]         C > B > D > A > F > E > G
+[BCFCBADD]         C > D > B > A > F > E > G
+[BCFCBGDB]         C > B > D > G > A > F > E
+[BCFCBGDD]         C > D > B > G > A > F > E
+[BCFCBGGA]         C > B > G > A > D > F > E
+[BCFCBGGD]         C > B > G > D > A > F > E
+[BCFCGFBA]         C > F > G > B > A > D > E
+[BCFCGFBD]         C > F > G > B > D > A > E
+[BCFCGFDD]         C > D > F > G > B > A > E
+[BCFCGFDG]         C > F > G > D > B > A > E
+[BCFCGGAC]         C > D > G > B > A > F > E
+[BCFCGGAG]         G > C > D > B > A > F > E
+[BCFCGGED]         C > D > G > B > F > E > A
+[BCFCGGEE]         C > G > F > E > D > B > A
+[BDEBDCAA]         B > A > D > C > E > F > G
+[BDEBDCAD]         B > D > A > C > E > F > G
+[BDEBDCCA]         B > D > C > A > E > F > G
+[BDEBDCCG]         B > D > C > G > A > E > F
+[BDEBDGAA]         B > A > D > G > C > E > F
+[BDEBDGAD]         B > D > A > G > C > E > F
+[BDEBDGGA]         B > D > G > A > C > E > F
+[BDEBDGGC]         B > D > G > C > A > E > F
+[BDEBGEAA]         B > A > E > G > D > C > F
+[BDEBGEAG]         B > E > G > A > D > C > F
+[BDEBGEDA]         B > E > G > D > A > C > F
+[BDEBGEDC]         B > E > G > D > C > A > F
+[BDEBGGCB]         B > A > G > D > C > E > F
+[BDEBGGCG]         G > B > A > D > C > E > F
+[BDEBGGFA]         B > A > G > D > E > F > C
+[BDEBGGFF]         B > G > E > F > A > D > C
+[BDEDBAAC]         D > B > A > C > E > F > G
+[BDEDBAAG]         D > B > A > G > C > E > F
+[BDEDBACB]         D > B > C > A > E > F > G
+[BDEDBACC]         D > C > B > A > E > F > G
+[BDEDBGCB]         D > B > C > G > A > E > F
+[BDEDBGCC]         D > C > B > G > A > E > F
+[BDEDBGGA]         D > B > G > A > C > E > F
+[BDEDBGGC]         D > B > G > C > A > E > F
+[BDEDGEBA]         D > E > G > B > A > C > F
+[BDEDGEBC]         D > E > G > B > C > A > F
+[BDEDGECC]         D > C > E > G > B > A > F
+[BDEDGECG]         D > E > G > C > B > A > F
+[BDEDGGAD]         D > C > G > B > A > E > F
+[BDEDGGAG]         G > D > C > B > A > E > F
+[BDEDGGFC]         D > C > G > B > E > F > A
+[BDEDGGFF]         D > G > E > F > C > B > A
+[BDFBDCAA]         B > A > D > C > F > E > G
+[BDFBDCAD]         B > D > A > C > F > E > G
+[BDFBDCCA]         B > D > C > A > F > E > G
+[BDFBDCCG]         B > D > C > G > A > F > E
+[BDFBDGAA]         B > A > D > G > C > F > E
+[BDFBDGAD]         B > D > A > G > C > F > E
+[BDFBDGGA]         B > D > G > A > C > F > E
+[BDFBDGGC]         B > D > G > C > A > F > E
+[BDFBGFAA]         B > A > F > G > D > C > E
+[BDFBGFAG]         B > F > G > A > D > C > E
+[BDFBGFDA]         B > F > G > D > A > C > E
+[BDFBGFDC]         B > F > G > D > C > A > E
+[BDFBGGCB]         B > A > G > D > C > F > E
+[BDFBGGCG]         G > B > A > D > C > F > E
+[BDFBGGEA]         B > A > G > D > F > E > C
+[BDFBGGEE]         B > G > F > E > A > D > C
+[BDFDBAAC]         D > B > A > C > F > E > G
+[BDFDBAAG]         D > B > A > G > C > F > E
+[BDFDBACB]         D > B > C > A > F > E > G
+[BDFDBACC]         D > C > B > A > F > E > G
+[BDFDBGCB]         D > B > C > G > A > F > E
+[BDFDBGCC]         D > C > B > G > A > F > E
+[BDFDBGGA]         D > B > G > A > C > F > E
+[BDFDBGGC]         D > B > G > C > A > F > E
+[BDFDGFBA]         D > F > G > B > A > C > E
+[BDFDGFBC]         D > F > G > B > C > A > E
+[BDFDGFCC]         D > C > F > G > B > A > E
+[BDFDGFCG]         D > F > G > C > B > A > E
+[BDFDGGAD]         D > C > G > B > A > F > E
+[BDFDGGAG]         G > D > C > B > A > F > E
+[BDFDGGEC]         D > C > G > B > F > E > A
+[BDFDGGEE]         D > G > F > E > C > B > A
