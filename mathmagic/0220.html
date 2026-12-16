@@ -10,18 +10,19 @@ For example, if there are K=3 players and N=2 games, the best we can do is A vs 
 
 <P><hr><p><center><h1>ANSWERS</h1></center>
 
-Here are the best known results for the generalization.  Unless otherwise, stated, you should guess an ordering which is consistent with all the pairwise results.  The orange result was found by Zach DeStefano and corrected by Kevin Schmidt in 2026.  The gray result was found by Konstantin Knop.  The purple results were found by Vamshi Jandhyala, who also corrected some other results, and confirmed that all the small results are optimal.  Later, Devanshi Jain confirmed they were all optimal.<p>
+Here are the best known results for the generalization.  Unless otherwise, stated, you should guess an ordering which is consistent with all the pairwise results.  The orange result was found by Zach DeStefano and corrected by Kevin Schmidt in 2026.  The gray result was found by Konstantin Knop.  The purple results were found by Vamshi Jandhyala, who also corrected some other results, and confirmed that all the small results are optimal.  Zeel Patel send some solutions, shown in yellow.  Later, Devanshi Jain confirmed they were all optimal, and sent the light blue solutions.<p>
 
 <CENTER><FONT SIZE=+2>Ranking All the Players in the Tournament</FONT></CENTER>
 <TABLE border=1 align=center cellpadding=4>
 <TR align=center bgcolor=FFFFDD><th rowspan=2 colspan=2><th colspan=6>Players
-<TR align=center bgcolor=FFFFDD><th>2<th>3<th>4<th>5<th>6
-<TR align=center><th rowspan=13 bgcolor=FFFFDD>G<br>a<br>m<br>e<br>s<th bgcolor=FFFFDD width=20>0
+<TR align=center bgcolor=FFFFDD><th>2<th>3<th>4<th>5<th>6<th>7
+<TR align=center><th rowspan=19 bgcolor=FFFFDD>G<br>a<br>m<br>e<br>s<th bgcolor=FFFFDD width=20>0
 <td><font color=red>1/2 = 50%
 <td><font color=red>1/6 = 16.7%
 <td><font color=red>1/24 = 4.17%
 <td><font color=red>1/120 = .833%
 <td><font color=red>1/720 = .139%
+<td><font color=red>1/5040 = .0198%
 
 <TR align=center><th bgcolor=FFFFDD>1
 <td>A vs B<br><font color=red>2/3 = 66.7%
@@ -29,6 +30,7 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td>A vs B<br><font color=red>1/18 = 5.56%
 <td>A vs B<br><font color=red>1/90 = 1.11%
 <td>A vs B<br><font color=red>1/540 = .185%
+<td bgcolor=DDFFFF><font color=red>1/3780 = .0265%
 
 <TR align=center><th bgcolor=FFFFDD>2
 <td>A vs B<br><font color=red>2/3 = 66.7%
@@ -36,6 +38,7 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td>A vs B, A vs C<br><font color=red>2/27 = 7.41%
 <td>A vs B, A vs C<br><font color=red>2/135 = 1.48%
 <td>A vs B, A vs C<br><font color=red>1/405 = .247%
+<td bgcolor=DDFFFF><font color=red>1/2835 = .0353%
 
 <TR align=center><th bgcolor=FFFFDD>3
 <td>A vs B best-of-3<br><font color=red>20/27 = 74.1%
@@ -43,6 +46,7 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td>A plays everyone<br><font color=red>8/81 = 9.88%
 <td>A vs B, A vs C, A vs D<br><font color=red>8/405 = 1.98%
 <td>A vs B, A vs C, A vs D<br><font color=red>4/1215 = .329%
+<td bgcolor=DDFFFF><font color=red>4/8505 = .047%
 
 <TR align=center><th bgcolor=FFFFDD>4
 <td>A vs B best-of-3<br><font color=red>20/27 = 74.1%
@@ -50,6 +54,7 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td>A plays everyone<br>2 with equal records play<br><font color=red>32/243 = 13.2%
 <td>A plays everyone<br><font color=red>32/1215 = 2.63%
 <td>A vs B, A vs C, A vs D, A vs E<br><font color=red>16/3645 = .439%
+<td bgcolor=DDFFFF><font color=red>16/25515 = .0627%
 
 <TR align=center><th bgcolor=FFFFDD>5
 <td>A vs B best-of-5<br><font color=red>64/81 = 79.0%
@@ -57,6 +62,7 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td>A plays everyone<br>2 with equal records (say B and C) play<br>if necessary, B plays D<br><font color=red>112/729 = 15.4%
 <td>A plays everyone<br>2 with equal records play<br><font color=red>128/3645 = 3.51%
 <td>A plays everyone<br><font color=red>64/10935 = .585%
+<td bgcolor=DDFFFF><font color=red>64/76545 = .0836%
 
 <TR align=center><th bgcolor=FFFFDD>6
 <td>A vs B best-of-5<br><font color=red>64/81 = 79.0%
@@ -64,6 +70,7 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td>A plays everyone<br>if A wins 0 or 3, B vs C and B vs D<br>and if necessary, C vs D<br>otherwise, 2 with equal records play<br>and closest to A plays A twice more<br><font color=red>352/2187 = 16.1%
 <td>A plays everyone<br>2 with equal records play<br>if possible, 2 with equal records play<br>otherwise, 2 with equal records against<br>A play for the first time<br><font color=red>512/10935 = 4.68%
 <td>A plays everyone<br>2 with equal records play<br><font color=red>256/32805 = .780%
+<td bgcolor=DDFFFF><font color=red>256/229635 = .111%
 
 <TR align=center><th bgcolor=FFFFDD>7
 <td>A vs B best-of-7<br><font color=red>1808/2187 = 82.7%
@@ -71,43 +78,93 @@ Here are the best known results for the generalization.  Unless otherwise, state
 <td bgcolor=CBC3E3><font color=red>1216/6561 = 18.5%
 <td bgcolor=DDDDDD><font color=red>1984/32805
 <td>A plays everyone<br>2 with equal records play<br>another 2 with equal records play<br><font color=red>1024/98415 = 1.04%
+<td bgcolor=DDFFFF><font color=red>1024/688905 = .149%
 
+<TR align=center><th bgcolor=FFFFDD>8
+<td><font color=red>1808/2187 = 82.7%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>9568/19683 = 48.6%
+<td bgcolor=DDFFFF><font color=red>3968/19683 = 20.2%
+<td bgcolor=FFFFBB><font color=red>6016/98415 = 6.11%
+<td bgcolor=FFFFBB><font color=red>4096/295245 = 1.39%
+<td bgcolor=DDFFFF><font color=red>4096/2066715 = .198%
+
+<TR align=center><th bgcolor=FFFFDD>9
+<td><font color=red>16832/19683 = 85.5%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>29792/59049 = 50.5%
+<td bgcolor=DDFFFF><font color=red>12800/59049 = 21.7%
+<td bgcolor=FFFFBB><font color=red>20224/295245 = 6.85%
+<td bgcolor=FFFFBB><font color=red>16384/885735 = 1.85%
+<td bgcolor=DDFFFF><font color=red>16384/6200145 = .264%
+
+<TR align=center><th bgcolor=FFFFDD>10
+<td><font color=red>16832/19683 = 85.5%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>94016/177147 = 53.1%
+<td bgcolor=DDFFFF><font color=red>41344/177147 = 23.3%
+<td bgcolor=FFFFBB><font color=red>23552/295245 = 7.98%
+<td bgcolor=FFFFBB><font color=red>55808/2657205 = 2.1%
+<td bgcolor=DDFFFF><font color=red>65536/18600435 = .352%
+
+<TR align=center><th bgcolor=FFFFDD>11
+<td><font color=red>640/729 = 87.8%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>291904/531441 = 54.9%
+<td bgcolor=DDFFFF><font color=red>44800/177147 = 25.3%
+<td bgcolor=FFFFBB><font color=red>5120/59049 = 8.67%
+<td bgcolor=FFFFBB><font color=red>177152/7971615 = 2.22%
+<td bgcolor=DDFFFF><font color=red>262144/55801305 = .47%
+
+<TR align=center><th bgcolor=FFFFDD>12
+<td><font color=red>640/729 = 87.8%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>909184/1594323 = 57%
+<td bgcolor=DDFFFF><font color=red>424448/1594323 = 26.6%
+<td bgcolor=FFFFBB><font color=red>83456/885735 = 9.42%
+<td bgcolor=FFFFBB><font color=red>616448/23914845 = 2.58%
+<td bgcolor=DDFFFF><font color=red>.623%
+
+<TR align=center><th bgcolor=FFFFDD>13
+<td><font color=red>476416/531441 = 89.6%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>2817920/4782969 = 58.9%
+<td bgcolor=DDFFFF><font color=red>1361920/4782969 = 28.5%
+<td bgcolor=DDFFFF><font color=red>2456576/23914845 = 10.3%
+<td bgcolor=FFFFBB><font color=red>26624/885735 = 3.01%
+<td bgcolor=DDFFFF><font color=red>.674%
+
+<TR align=center><th bgcolor=FFFFDD>14
+<td><font color=red>476416/531441 = 89.6%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>8702720/14348907 = 60.7%
+<td bgcolor=DDFFFF><font color=red>4297216/14348907 = 29.9%
+<td bgcolor=DDFFFF><font color=red>8018944/71744535 = 11.2%
+<td bgcolor=FFFFBB><font color=red>1396736/43046721 = 3.24%
+<td bgcolor=DDFFFF><font color=red>.728%
+
+<TR align=center><th bgcolor=FFFFDD>15
+<td><font color=red>4360960/4782969 = 91.2%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>26887936/43046721 = 62.5%
+<td bgcolor=DDFFFF><font color=red>13573120/43046721 = 31.5%
+<td bgcolor=DDFFFF><font color=red>8603648/71744535 = 12%
+<td bgcolor=DDFFFF><font color=red>3.58%
+<td bgcolor=DDFFFF><font color=red>.857%
+<TR align=center><th bgcolor=FFFFDD>16
+<td><font color=red>4360960/4782969 = 91.2%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>64%
+<td bgcolor=DDFFFF><font color=red>14256128/43046721 = 33.1%
+<td bgcolor=DDFFFF><font color=red>12.9%
+<td bgcolor=DDFFFF><font color=red>3.98%
+<td bgcolor=DDFFFF><font color=red>1.01%
+<TR align=center><th bgcolor=FFFFDD>17
+<td><font color=red>13265920/14348907 = 92.5%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>65.6%
+<td bgcolor=DDFFFF><font color=red>34.6%
+<td bgcolor=DDFFFF><font color=red>13.8%
+<td bgcolor=DDFFFF><font color=red>4.33%
+<td bgcolor=DDFFFF><font color=red>1.09%
+<TR align=center><th bgcolor=FFFFDD>18
+<td><font color=red>13265920/14348907 = 92.5%
+<td bgcolor=DDFFFF>chase the runner-up<br><font color=red>67%
+<td bgcolor=DDFFFF><font color=red>36.1%
+<td bgcolor=DDFFFF><font color=red>14.7%
+<td bgcolor=DDFFFF><font color=red>4.72%
+<td>
 </TABLE><p>
-
-In 2026, Zeel Patel extended the table to more than 7 games:<p>
-
-<TABLE border=1 align=center cellpadding=5>
-<tr align=center><th>Games \ Players<th>5<th>6
-<tr align=center><th>8<td>6016/98415<td>4096/295245
-<tr align=center><th>9<td>20224/295245<td>16384/885735
-<tr align=center><th>10<td>23552/295245<td>55808/2657205
-<tr align=center><th>11<td>5120/59049<td>177152/7971615
-<tr align=center><th>12<td>83456/885735<td>616448/23914845
-<tr align=center><th>13<td><td>26624/885735
-<tr align=center><th>14<td><td>1396736/43046721
-</table><p>
-
-In 2026, Arihant Bansal calculated the best strategies for 7 players.  The table below shows the probabilities of success.  Click on a link to see the strategies.<p>
-
-<table align=center border=1 cellpadding=5>
-<tr align=center><th>Games<th>Probablity
-<tr align=center><td>1<td><a href="0220/7-1.txt">1/2520</a>
-<tr align=center><td>2<td><a href="0220/7-2.txt">1/1890</a>
-<tr align=center><td>3<td><a href="0220/7-3.txt">2/2835</a>
-<tr align=center><td>4<td><a href="0220/7-4.txt">8/8505</a>
-<tr align=center><td>5<td><a href="0220/7-5.txt">32/25515</a>
-<tr align=center><td>6<td><a href="0220/7-6.txt">128/76545</a>
-<tr align=center><td>7<td><a href="0220/7-7.txt">512/229635</a>
-<tr align=center><td>8<td><a href="0220/7-8.txt">2048/688905</a>
-<tr align=center><td>9<td><a href="0220/7-9.txt">8192/2066715</a>
-<tr align=center><td>10<td><a href="0220/7-10.txt">32768/6200145</a>
-<tr align=center><td>11<td><a href="0220/7-11.txt">131072/18600435</a>
-<tr align=center><td>12<td><a href="0220/7-12.txt">1042432/167403915</a>
-<tr align=center><td>13<td><a href="0220/7-13.txt">2338816/502211745</a>
-<tr align=center><td>14<td><a href="0220/7-14.txt">4677632/1506635235</a>
-<tr align=center><td>15<td><a href="0220/7-15.txt">9355264/4519905705</a>
-</table><p>
-
 
 
 Piotr Zieli&nacute;ski found most of the solutions for the original problem, shaded in light green below.<p>
@@ -116,7 +173,7 @@ Piotr Zieli&nacute;ski found most of the solutions for the original problem, sha
 <TABLE border=1 align=center cellpadding=4>
 <TR align=center bgcolor=FFFFDD><th rowspan=2 colspan=2><th colspan=6>Players
 <TR align=center bgcolor=FFFFDD><th>2<th>3<th>4<th>5<th>6<th>7
-<TR align=center><th rowspan=13 bgcolor=FFFFDD>G<br>a<br>m<br>e<br>s<th bgcolor=FFFFDD width=20>0
+<TR align=center><th rowspan=19 bgcolor=FFFFDD>G<br>a<br>m<br>e<br>s<th bgcolor=FFFFDD width=20>0
 <td>guess<br><font color=red>1/2 = 50%
 <td>guess<br><font color=red>1/3 = 33.3%
 <td>guess<br><font color=red>1/4 = 25%
@@ -219,6 +276,54 @@ Piotr Zieli&nacute;ski found most of the solutions for the original problem, sha
 <td bgcolor=EEFFEE>it's complicated<br><font color=red>4276042/7971615 = 53.6%
 <td bgcolor=EEFFEE><a href="0220/6,12.html">it's complicated</a><br><font color=red>11194744/23914845 = 46.8%
 <td bgcolor=EEFFEE>it's complicated<br><font color=red>13874431/33480783 = 41.4%
+
+<TR align=center><th bgcolor=FFFFDD>13
+<td bgcolor=DDFFFF><font color=red>476416/531441 = 89.6%
+<td bgcolor=DDFFFF><font color=red>1205696/1594323 = 75.6%
+<td bgcolor=DDFFFF><font color=red>3066448/4782969 = 64.1%
+<td bgcolor=DDFFFF><font color=red>13179008/23914845 = 55.1%
+<td bgcolor=DDFFFF><font color=red>11542432/23914845 = 48.3%
+<td bgcolor=DDFFFF><font color=red>42.8%
+
+<TR align=center><th bgcolor=FFFFDD>14
+<td bgcolor=DDFFFF><font color=red>476416/531441 = 89.6%
+<td bgcolor=DDFFFF><font color=red>11032832/14348907 = 76.9%
+<td bgcolor=DDFFFF><font color=red>3135328/4782969 = 65.6%
+<td bgcolor=DDFFFF><font color=red>1502816/2657205 = 56.6%
+<td bgcolor=DDFFFF><font color=red>21353020/43046721 = 49.6%
+<td>
+
+<TR align=center><th bgcolor=FFFFDD>15
+<td bgcolor=DDFFFF><font color=red>4360960/4782969 = 91.2%
+<td bgcolor=DDFFFF><font color=red>415360/531441 = 78.2%
+<td bgcolor=DDFFFF><font color=red>28827872/43046721 = 67%
+<td bgcolor=DDFFFF><font color=red>13851584/23914845 = 57.9%
+<td bgcolor=DDFFFF><font color=red>12187664/23914845 = 51%
+<td>
+
+<TR align=center><th bgcolor=FFFFDD>16
+<td bgcolor=DDFFFF><font color=red>4360960/4782969 = 91.2%
+<td bgcolor=DDFFFF><font color=red>34139840/43046721 = 79.3%
+<td bgcolor=DDFFFF><font color=red>68.2%
+<td bgcolor=DDFFFF><font color=red>59.3%
+<td bgcolor=DDFFFF><font color=red>52.2%
+<td>
+
+<TR align=center><th bgcolor=FFFFDD>17
+<td bgcolor=DDFFFF><font color=red>13265920/14348907 = 92.5%
+<td bgcolor=DDFFFF><font color=red>80.4%
+<td bgcolor=DDFFFF><font color=red>69.6%
+<td bgcolor=DDFFFF><font color=red>60.6%
+<td>
+<td>
+
+<TR align=center><th bgcolor=FFFFDD>18
+<td bgcolor=DDFFFF><font color=red>13265920/14348907 = 92.5%
+<td bgcolor=DDFFFF><font color=red>81.4%
+<td bgcolor=DDFFFF><font color=red>70.7%
+<td bgcolor=DDFFFF><font color=red>61.8%
+<td>
+<td>
 </TABLE><p>
 
 
