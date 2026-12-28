@@ -3,7 +3,7 @@
 
 <CENTER><H1>Problem of the Month (August 2008)</H1></CENTER>
 
-This month we consider tiling the lines of an n&times;m grid using the ten digits, as they usually appear on a digital clock.  We are interested in the possible totals of the digits for a given m and n.  Digits can intersect, and be rotated.  Digits can not overlap, or be reflected.  For small grids, what are the possible digit totals?  For large grids, what are the smallest and largest possible totals?
+This month we consider tiling the lines of an n&times;m grid using the ten digits, as they usually appear on a digital clock.  We are interested in the possible totals of the digits for a given m and n.  Digits can intersect, and be rotated.  Digits cannot overlap, or be reflected.  For small grids, what are the possible digit totals?  For large grids, what are the smallest and largest possible totals?
 
 
 
@@ -15,20 +15,29 @@ Here is a table of the smallest and largest possible totals for various m&times;
 <table align=center border=1 bgcolor=lightyellow cellpadding=5>
 <tr bgcolor=DDFFDD><th><font size=+1>n \ m<th width=60>0<th width=60>1<th width=60>2<th width=60>3
 <tr align=center><th bgcolor=DDFFDD>0<td>0 / 0
-<tr align=center><th bgcolor=DDFFDD>1<td><font color=red>&phi;<td><font color=red>&phi;
-<tr align=center><th bgcolor=DDFFDD>2<td>1 / 1<td>4 / 8<td>6 / 18
-<tr align=center><th bgcolor=DDFFDD>3<td><font color=red>&phi;<td><font color=red>&phi;<td>9 / 31<td>17 / 46<br>(BH/AS)
-<tr align=center><th bgcolor=DDFFDD>4<td>2 / 2<td><font color=red>&phi;<td>5 / 44<br>(EF/DB)<td>14 / 57<br>(LL)
-<tr align=center><th bgcolor=DDFFDD>5<td><font color=red>&phi;<td>14 / 20<td>8 / 47<td>14 / 75 <br>(LL)
-<tr align=center><th bgcolor=DDFFDD>6<td>3 / 3<td><font color=red>&phi;<td>10 / 57<td>19 / 84 <br>(LL)
-<tr align=center><th bgcolor=DDFFDD>7<td><font color=red>&phi;<td>16 / 34<td>13 / 70<td> 22 / 104<br>(LL)
-<tr align=center><th bgcolor=DDFFDD>8<td>4 / 4<td>21 / 27<td>15 / 87<td>22 / 117<br>(LL)
-<tr align=center><th bgcolor=DDFFDD>9<td><font color=red>&phi;<td>20 / 48<td>18 / 90<td>25 / 133 <br>(LL)
+<tr align=center><th bgcolor=DDFFDD>1
+<td><font color=red>&phi;<td><font color=red>&phi;
+<tr align=center><th bgcolor=DDFFDD>2
+<td>1 / 1<td>4 / 8<td>6 / 18
+<tr align=center><th bgcolor=DDFFDD>3
+<td><font color=red>&phi;<td><font color=red>&phi;<td>9 / 31<td>17 / 46<br>(BH/AS)
+<tr align=center><th bgcolor=DDFFDD>4
+<td>2 / 2<td><font color=red>&phi;<td>5 / 44<br>(EF/DB)<td>14 / 57<br>(LL)
+<tr align=center><th bgcolor=DDFFDD>5
+<td><font color=red>&phi;<td>14 / 20<td>8 / 49<br>(/KK)<td>14 / 75 <br>(LL)
+<tr align=center><th bgcolor=DDFFDD>6
+<td>3 / 3<td><font color=red>&phi;<td>10 / 60<br>(/KK)<td>19 / 84 <br>(LL)
+<tr align=center><th bgcolor=DDFFDD>7
+<td><font color=red>&phi;<td>16 / 34<td>13 / 70<td> 22 / 104<br>(LL)
+<tr align=center><th bgcolor=DDFFDD>8
+<td>4 / 4<td>21 / 27<td>15 / 87<td>22 / 117<br>(LL)
+<tr align=center><th bgcolor=DDFFDD>9
+<td><font color=red>&phi;<td>20 / 48<td>18 / 90<td>25 / 133 <br>(LL)
 </table><p>
 
-Anti Solg and Bruce Herdt sent many 3&times;3 grids.<p>
+Anti Solg and Bruce Herdt sent many 3&times;3 grids.  Konan Kiichi improved some maximums.<p>
 
-In 2026, Le Le sent many u[[er and lower bounds.<p>
+In 2026, Le Le sent many upper and lower bounds.<p>
 
 Luke Pebody showed that the smallest totals for large 1&times;n grids depend on n mod 3, and that the largest totals for large 1&times;n grids depend on n mod 2:<p>
 
@@ -61,7 +70,7 @@ Luke Pebody found this group of 7's that tiles the plane, giving him hope that f
 <center><img src="0808/max-7.gif"></center>
 </table><p>
 
-David Bevan found the largest totals for 2n&times;4 and 4n&times;6 grids:<p>
+David Bevan found larget totals for 2n&times;4 and 4n&times;6 grids:<p>
 
 <table border=1 cellpadding=10 align=center bgcolor=EEEEFF><tr><td>
 <center><font size=+1>2n&times;4 grid with total 42n+2</font></center>
@@ -70,6 +79,8 @@ David Bevan found the largest totals for 2n&times;4 and 4n&times;6 grids:<p>
 <center><img src="0808/max-6x4n.gif"></center>
 </table><p>
 
+In 2026, Konan Kiichi found a larger total for k&ge;3:<p>
+<center><img src="0808/larger.png" width=500></center>
 
 <p><hr><p>
 
@@ -172,4 +183,4 @@ Here are the known 2&times;n solutions for small n:<p>
 </table>
 </table><p>
 
-<HR><p>If you can extend any of these results, please <a href="mailto:erichfriedman68@gmail.com">e-mail</a> me.  Click <a href="https://erich-friedman.github.io/mathmagic/">here</a> to go back to Math Magic.  <font size=-1>Last updated 12/26/26.<font></BODY></HTML>
+<HR><p>If you can extend any of these results, please <a href="mailto:erichfriedman68@gmail.com">e-mail</a> me.  Click <a href="https://erich-friedman.github.io/mathmagic/">here</a> to go back to Math Magic.  <font size=-1>Last updated 12/28/26.<font></BODY></HTML>
