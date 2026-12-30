@@ -1,0 +1,70 @@
+Play two disjoint pairs. Their winners meet in game 3. Name the winner
+of game 3 A and the loser C. The player who lost to A in the opening
+round is B. The player who lost to C is D.
+Call the remaining player E.
+Keep those names. Start at row 09-0001 for game 4.
+
+Row        Game   Play    If first wins    If second wins
+@09-0001    4     CE      C > 09-0002     E > 09-0003
+@09-0002    5     DE      D > 09-0004     E > 09-0005
+@09-0003    5     BC      B > 09-0006     C > 09-0007
+@09-0004    6     BD      B > 09-0008     D > 09-0009
+@09-0005    6     BE      B > 09-0010     E > 09-0011
+@09-0006    6     AE      A > 09-0012     E > 09-0013
+@09-0007    6     AE      A > 09-0014     E > 09-0015
+@09-0008    7     BC      B > 09-0016     C > 09-0017
+@09-0009    7     BE      B > 09-0018     E > 09-0019
+@09-0010    7     BC      B > 09-0020     C > 09-0021
+@09-0011    7     BD      B > 09-0022     D > 09-0023
+@09-0012    7     BE      B > 09-0024     E > 09-0025
+@09-0013    7     BD      B > 09-0026     D > 09-0027
+@09-0014    7     BD      B > 09-0028     D > 09-0029
+@09-0015    7     BD      B > 09-0030     D > 09-0031
+@09-0016    8     AB      A > 09-0032     B > 09-0033
+@09-0017    8     BD      B > 09-0034     D > 09-0035
+@09-0018    8     CD      C > 09-0036     D > 09-0037
+@09-0019    8     AC      A > 09-0038     C > 09-0039
+@09-0020    8     AB      A > 09-0040     B > 09-0041
+@09-0021    8     BD      B > 09-0042     D > 09-0043
+@09-0022    8     CE      C > 09-0044     E > 09-0045
+@09-0023    8     AC      A > 09-0046     C > 09-0047
+@09-0024    8     CD      C > 09-0048     D > 09-0049
+@09-0025    8     BD      B > 09-0050     D > 09-0051
+@09-0026    8     AB      A > 09-0052     B > 09-0053
+@09-0027    8     AD      A > 09-0054     D > 09-0055
+@09-0028    8     BE      B > 09-0056     E > 09-0057
+@09-0029    8     DE      D > 09-0058     E > 09-0059
+@09-0030    8     AC      A > 09-0060     C > 09-0061
+@09-0031    8     AD      A > 09-0062     D > 09-0063
+@09-0032    9     BC      B > ABCDE       C > ABCDE
+@09-0033    9     AB      A > ABCDE       B > BACDE
+@09-0034    9     DE      D > ACBDE       E > ACBDE
+@09-0035    9     BD      B > ACBDE       D > ACDBE
+@09-0036    9     AC      A > ACDBE       C > ACDBE
+@09-0037    9     AD      A > ACDBE       D > DABCE
+@09-0038    9     CD      C > ACDEB       D > ACDEB
+@09-0039    9     AD      A > ACDEB       D > CDAEB
+@09-0040    9     BC      B > ABCED       C > ABCED
+@09-0041    9     AB      A > ABCED       B > BACED
+@09-0042    9     AC      A > ACBED       C > ACBED
+@09-0043    9     BD      B > ACBED       D > ACDBE
+@09-0044    9     AC      A > ACEBD       C > ACEBD
+@09-0045    9     AE      A > ACEBD       E > EABCD
+@09-0046    9     CE      C > ACEDB       E > ACEDB
+@09-0047    9     AE      A > ACEDB       E > CEADB
+@09-0048    9     CE      C > ABCDE       E > ABECD
+@09-0049    9     BD      B > ABDEC       D > ADBEC
+@09-0050    9     AE      A > AEBCD       E > AEBCD
+@09-0051    9     CD      C > AEBCD       D > ADEBC
+@09-0052    9     AE      A > ABECD       E > EABCD
+@09-0053    9     AB      A > EABCD       B > BEACD
+@09-0054    9     BC      B > EABCD       C > EACDB
+@09-0055    9     DE      D > DEABC       E > EDABC
+@09-0056    9     CE      C > ACBDE       E > ABECD
+@09-0057    9     AE      A > AECBD       E > AECBD
+@09-0058    9     CD      C > ACDBE       D > ADECB
+@09-0059    9     AE      A > AECDB       E > AECDB
+@09-0060    9     AE      A > AECBD       E > EACBD
+@09-0061    9     AC      A > EACBD       C > ECABD
+@09-0062    9     AC      A > EACDB       C > EACDB
+@09-0063    9     CD      C > EACDB       D > DEACB

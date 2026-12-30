@@ -1,0 +1,38 @@
+Play two disjoint pairs. Their winners meet in game 3. Name the winner
+of game 3 A and the loser C. The player who lost to A in the opening
+round is B. The player who lost to C is D.
+Call the remaining player E.
+Keep those names. Start at row 08-0001 for game 4.
+
+Row        Game   Play    If first wins    If second wins
+@08-0001    4     CE      C > 08-0002     E > 08-0003
+@08-0002    5     DE      D > 08-0004     E > 08-0005
+@08-0003    5     BC      B > 08-0006     C > 08-0007
+@08-0004    6     BD      B > 08-0008     D > 08-0009
+@08-0005    6     BE      B > 08-0010     E > 08-0011
+@08-0006    6     AE      A > 08-0012     E > 08-0013
+@08-0007    6     AE      A > 08-0014     E > 08-0015
+@08-0008    7     BC      B > 08-0016     C > 08-0017
+@08-0009    7     BE      B > 08-0018     E > 08-0019
+@08-0010    7     BC      B > 08-0020     C > 08-0021
+@08-0011    7     BD      B > 08-0022     D > 08-0023
+@08-0012    7     BE      B > 08-0024     E > 08-0025
+@08-0013    7     BD      B > 08-0026     D > 08-0027
+@08-0014    7     BD      B > 08-0028     D > 08-0029
+@08-0015    7     BD      B > 08-0030     D > 08-0031
+@08-0016    8     AB      A > ABCDE       B > ABCDE
+@08-0017    8     BD      B > ACBDE       D > ACBDE
+@08-0018    8     CD      C > ACDBE       D > ACDBE
+@08-0019    8     AC      A > ACDEB       C > ACDEB
+@08-0020    8     AB      A > ABCED       B > ABCED
+@08-0021    8     BD      B > ACBED       D > ACBED
+@08-0022    8     CE      C > ACEBD       E > ACEBD
+@08-0023    8     AC      A > ACEDB       C > ACEDB
+@08-0024    8     CD      C > ABECD       D > ABDEC
+@08-0025    8     BD      B > AEBCD       D > ADEBC
+@08-0026    8     AB      A > EABCD       B > BEACD
+@08-0027    8     AD      A > EABCD       D > DEABC
+@08-0028    8     BE      B > ABECD       E > AECBD
+@08-0029    8     DE      D > ACDBE       E > AECDB
+@08-0030    8     AC      A > EACBD       C > EACBD
+@08-0031    8     AD      A > EACDB       D > DEACB

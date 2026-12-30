@@ -1,0 +1,37 @@
+Play three disjoint pairs. In the first game name the winner A and the
+loser B. In the second use C and D. In the third use E and F, always
+naming the winner first.
+Keep those names. Start at row 08-0001 for game 4.
+
+Row        Game   Play    If first wins    If second wins
+@08-0001    4     DF      D > 08-0002     F > 08-0003
+@08-0002    5     AE      A > 08-0004     E > 08-0005
+@08-0003    5     AC      A > 08-0006     C > 08-0007
+@08-0004    6     DE      D > 08-0008     E > 08-0009
+@08-0005    6     CE      C > 08-0010     E > 08-0011
+@08-0006    6     CF      C > 08-0012     F > 08-0013
+@08-0007    6     CE      C > 08-0014     E > 08-0015
+@08-0008    7     BE      B > 08-0016     E > 08-0017
+@08-0009    7     BD      B > 08-0018     D > 08-0019
+@08-0010    7     BF      B > 08-0020     F > 08-0021
+@08-0011    7     BF      B > 08-0022     F > 08-0023
+@08-0012    7     BF      B > 08-0024     F > 08-0025
+@08-0013    7     BC      B > 08-0026     C > 08-0027
+@08-0014    7     BD      B > 08-0028     D > 08-0029
+@08-0015    7     BD      B > 08-0030     D > 08-0031
+@08-0016    8     AC      A > ABCDEF      C > CABDEF
+@08-0017    8     BF      B > ACDEBF      F > ACDEFB
+@08-0018    8     BE      B > ABCEDF      E > ACEBDF
+@08-0019    8     BF      B > ACEDBF      F > ACEDFB
+@08-0020    8     AD      A > CEABDF      D > CDEABF
+@08-0021    8     AF      A > CDEAFB      F > CDEFAB
+@08-0022    8     BD      B > EABCDF      D > EACDBF
+@08-0023    8     AD      A > EACDFB      D > ECDAFB
+@08-0024    8     BC      B > ABCEFD      C > ACBEFD
+@08-0025    8     BD      B > ACEFBD      D > ACEFDB
+@08-0026    8     AE      A > ABEFCD      E > EABFCD
+@08-0027    8     BD      B > AEFCBD      D > AEFCDB
+@08-0028    8     BF      B > CABEFD      F > CAEFBD
+@08-0029    8     AF      A > CAEFDB      F > CEFADB
+@08-0030    8     AF      A > ECABFD      F > ECFABD
+@08-0031    8     AD      A > ECAFDB      D > ECFDAB
